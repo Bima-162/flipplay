@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorit Saya — FlipPlay</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-badge">FP</span>
+                <span>FlipPlay</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Beranda</a>
+                <a href="index.html#katalog" class="nav-link">Katalog</a>
+                <a href="favorites.html" class="nav-link active">Favorit Saya</a>
+                <a href="creator-studio.html" id="creator-studio-menu" class="nav-link hidden">Creator Studio</a>
+            </nav>
+            <div class="nav-auth">
+                <div id="nav-guest-actions" class="nav-auth">
+                    <a href="login.html" class="btn btn-secondary btn-sm">Login</a>
+                    <a href="register.html" class="btn btn-sm">Register</a>
+                </div>
+                <div id="nav-user-actions" class="nav-auth hidden">
+                    <span id="nav-user-name"></span>
+                    <span id="nav-user-role" class="role-badge"></span>
+                    <button type="button" id="logout-btn" class="btn btn-danger btn-sm">Logout</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container catalog-section">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Favorit Saya</h1>
+                <p class="page-subtitle">Koleksi media yang tersimpan pada akunmu.</p>
+            </div>
+            <a href="index.html#katalog" class="btn btn-secondary">Tambahkan Favorit</a>
+        </div>
+
+        <div id="favorites-loading" class="loading-box">
+            <div class="spinner"></div>
+            <span>Memuat favorit...</span>
+        </div>
+        <div id="favorites-error" class="alert alert-error hidden"></div>
+        <div id="favorites-empty" class="panel hidden" style="text-align:center;color:var(--text-muted);">
+            Belum ada media favorit. Buka katalog dan tekan tombol hati pada media yang kamu sukai.
+        </div>
+        <div id="favorites-list" class="media-grid"></div>
+    </main>
+
+    <footer>
+        <div class="container">FlipPlay &mdash; Modul 6 Pemrograman Web</div>
+    </footer>
+    <script type="module" src="js/favorites.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlipPlay — Katalog Anime, Manga, Drama &amp; Film</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-badge">FP</span>
+                <span>FlipPlay</span>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-menu" id="nav-menu">
+                <nav class="nav-links">
+                    <a href="#beranda" id="home-menu" class="nav-link active">Beranda</a>
+                    <a href="#katalog" id="catalog-menu" class="nav-link">Katalog</a>
+                    <a href="favorites.html" id="favorites-menu" class="nav-link hidden">Favorit Saya</a>
+                    <a href="creator-studio.html" id="creator-studio-menu" class="nav-link hidden">Creator Studio</a>
+                </nav>
+
+                <div class="nav-auth">
+                    <div id="nav-guest-actions" class="nav-auth">
+                        <a href="login.html" class="btn btn-secondary btn-sm">Login</a>
+                        <a href="register.html" class="btn btn-sm">Register</a>
+                    </div>
+                    <div id="nav-user-actions" class="nav-auth hidden">
+                        <span id="nav-user-name"></span>
+                        <span id="nav-user-role" class="role-badge"></span>
+                        <button type="button" id="check-profile-btn" class="btn btn-secondary btn-sm">Cek Profil</button>
+                        <button type="button" id="logout-btn" class="btn btn-danger btn-sm">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="beranda">
+            <div class="hero-media-wall" id="hero-media-wall" aria-hidden="true"></div>
+            <div class="hero-vignette" aria-hidden="true"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <span class="eyebrow">Cerita seru, pilihannya luas</span>
+                    <h1>Temukan tontonanmu berikutnya.</h1>
+                    <p>Anime, manga, drama, dan film dalam satu katalog. Jelajahi, simpan favoritmu, dan lanjutkan kapan saja.</p>
+                    <div class="hero-actions">
+                        <a href="#katalog" class="btn btn-hero">Mulai Menonton</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container catalog-section" id="katalog">
+            <div class="page-header">
+                <div>
+                    <h2 class="page-title">Katalog FlipPlay</h2>
+                    <p class="page-subtitle">Cari judul baru atau simpan yang sudah jadi favoritmu.</p>
+                </div>
+            </div>
+
+            <div id="flash-banner" class="alert hidden"></div>
+            <div id="profile-banner" class="alert alert-info hidden"></div>
+
+            <div class="toolbar">
+                <form id="search-form" class="toolbar-search">
+                    <input type="search" id="search-input" placeholder="Cari judul anime atau manga...">
+                    <button type="submit" id="search-btn" class="btn">Cari</button>
+                </form>
+                <select id="type-filter" style="max-width: 180px;">
+                    <option value="">Semua Kategori</option>
+                    <option value="Anime">Anime</option>
+                    <option value="Manga">Manga</option>
+                    <option value="Drama">Drama</option>
+                    <option value="Film">Film</option>
+                </select>
+            </div>
+
+            <div id="loading-state" class="loading-box hidden">
+                <div class="spinner"></div>
+                <span>Memuat katalog media FlipPlay...</span>
+            </div>
+
+            <div id="error-state" class="alert alert-error hidden"></div>
+
+            <div id="media-list" class="media-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">FlipPlay &mdash; Modul 6 Pemrograman Web</div>
+    </footer>
+
+    <script type="module" src="js/home.js"></script>
+</body>
+</html>
+

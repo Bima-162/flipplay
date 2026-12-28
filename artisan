@@ -1,0 +1,12 @@
+#!/usr/bin/env php
+<?php
+
+$backend = __DIR__.'/Modul5-webdemo-main';
+
+if (!is_file($backend.'/artisan')) {
+    fwrite(STDERR, "Laravel backend tidak ditemukan di: {$backend}\n");
+    exit(1);
+}
+
+chdir($backend);
+require $backend.'/artisan';
